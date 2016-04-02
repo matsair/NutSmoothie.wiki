@@ -1,12 +1,14 @@
+Example how to use a data source.    
+
     TaskDataSource taskDataSource;
     
-    // Initialize data source.
+    // Initialize data source
     taskDataSource = new TaskDataSource(this);
     taskDataSource.open();
 
-    // Then access the datasource.
+    // Then access the datasource
     taskDataSource.addTask(new Task("Buy nutz", 100));
     List<Task> tasks = taskDataSource.getAllTasks();
     
-    // Close when done.
+    // Close when done
     taskDataSource.close()
