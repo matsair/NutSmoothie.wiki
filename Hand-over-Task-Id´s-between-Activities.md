@@ -1,7 +1,6 @@
 In the outgoing class:
 
-   @Override
-                    public void onClick(View v) {
+                  public void onClick(View v) {
 
                         Intent i = new Intent(getApplicationContext(),
                                 AnyActivity.class);
