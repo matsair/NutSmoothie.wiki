@@ -6,7 +6,7 @@ In the outgoing class:
 
                         Intent i = new Intent(getApplicationContext(),
                                 AnyActivity.class);
-                            i.putExtra("~~taskId~~ task", ~~taskId~~ task);
+                            i.putExtra("task", task);
                         startActivity(i);
                     }
 
@@ -14,7 +14,7 @@ In the incoming class:
 
     Bundle extras = getIntent().getExtras();
 	        if (extras != null) {
-	            ~~String~~ Task user~~Id~~Task = extras.getString("~~taskid~~ task");
+	            Task userTask = extras.getString("task");
 	        }
 
 
